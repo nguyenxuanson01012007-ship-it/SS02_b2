@@ -6,7 +6,7 @@
 
 CREATE TABLE PRODUCTS (
     ID INT PRIMARY KEY, 
-    ProductName VARCHAR(100) NOT NULL,  -- Tối ưu độ dài phù hợp với tên sản phẩm thực tế
-    Price BIGINT NOT NULL, -- Sử dụng BIGINT để tính toán tiền VNĐ chính xác 100%, không sai số làm tròn
-    Description VARCHAR(1000)  -- Thay TEXT bằng VARCHAR có giới hạn để lưu trữ hiệu quả hơn trong bộ nhớ
+    ProductName VARCHAR(100) NOT NULL,  
+    Price BIGINT NOT NULL, 
+    Description VARCHAR(1000)
 );
